@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="DemoQA and HerokuApp Suite">
+
+    <test name="DemoQA and HerokuApp Tests">
+        <classes>
+            <!-- DemoQA -->
+            <class name="com.demoqa.tests.AlertsFrameWindowsTests"/>
+            <class name="com.demoqa.tests.BookStoreTests"/>
+            <class name="com.demoqa.tests.ElementsTests"/>
+
+            <!-- HerokuApp -->
+            <class name="com.demoqa.tests.JsAlertsTests"/>
+            <class name="com.demoqa.tests.NestedFramesTests"/>
+        </classes>
+    </test>
+
+</suite>
